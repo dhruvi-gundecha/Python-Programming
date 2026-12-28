@@ -1,0 +1,3 @@
+student = dict()
+
+print(student)
